@@ -1,0 +1,90 @@
+
+
+<suite name="Suite">
+
+  <test name="LoginTest" enabled="true">
+  <groups>
+  <run>
+  <include name = "smoke"/>
+  </run>
+  </groups>
+  <classes>
+      <class name="tests.LoginTest"/>
+  </classes>
+   </test>
+
+  <test name="TextBoxTest" enabled="false">
+    <classes>
+      <class name="tests.TextBoxTest"/>
+    </classes>
+  </test>
+
+  <test name="CheckBoxTest" enabled="false">
+    <classes>
+      <class name="tests.CheckBoxTest"/>
+    </classes>
+  </test>
+
+  <test name="RadioButtonTest" enabled="false">
+    <classes>
+      <class name="tests.RadioButtonTest"/>
+    </classes>
+  </test>
+
+  <test name="WebTableTest" enabled="false">
+    <classes>
+      <class name="tests.WebTableTest"/>
+    </classes>
+  </test>
+
+  <test name="MenuTest" enabled="false">
+    <classes>
+      <class name="tests.MenuTest"/>
+    </classes>
+  </test>
+
+  <test name="SelectMenuTest" enabled="false">
+    <classes>
+      <class name="tests.SelectMenuTest"/>
+    </classes>
+  </test>
+
+  <test name="ButtonsTest" enabled="false">
+    <classes>
+      <class name="tests.ButtonsTest"/>
+    </classes>
+  </test>
+
+  <test name="AlertsTest" enabled="false">
+    <classes>
+      <class name="tests.AlertsTest"/>
+    </classes>
+  </test>
+
+  <test name="NestedFrameTest" enabled="false">
+    <classes>
+      <class name="tests.NestedFrameTest"/>
+    </classes>
+  </test>
+
+  <test name="LinksTest" enabled="false">
+    <classes>
+      <class name="tests.LinksTest"/>
+    </classes>
+  </test>
+
+  <test name="ModalDialogsTest" enabled="false">
+    <classes>
+      <class name="tests.ModalDialogsTest"/>
+    </classes>
+  </test>
+
+  <test name="UploadTest" enabled="false">
+    <classes>
+      <class name="tests.UploadTest"/>
+    </classes>
+  </test>
+
+</suite>
+	
+	
